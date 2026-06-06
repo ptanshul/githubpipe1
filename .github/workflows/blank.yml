@@ -1,0 +1,14 @@
+name: My First Pipeline
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run a multi-line script
+        run: |
+          echo "Pipeline Started"
+          date
+          echo "Pipeline Finished"
